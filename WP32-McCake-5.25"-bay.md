@@ -2,26 +2,31 @@ This is a 5.25" bay for retro PCs that use the [https://www.serdashop.com/](Serd
 
 Bay + PCB have been tested and seem to work well.
 
-![image](https://user-images.githubusercontent.com/884834/124360159-944fea80-dc28-11eb-87fa-5ab4bda11be3.png)
-
-![image](https://user-images.githubusercontent.com/884834/124390280-16084c80-dceb-11eb-9aac-38e4baddc9fc.png)
-
-![image](https://user-images.githubusercontent.com/884834/124390288-26b8c280-dceb-11eb-93ac-455ed4f14fee.png)
-
-![20210910_171233](https://user-images.githubusercontent.com/884834/132877155-81e0a804-c985-4adc-b823-88f555d96014.jpg)
-
-Gerber: https://github.com/bzeiss/retro-pcbs/blob/main/mccake-5.25-inch-bay/kicad/gerber/mccake-5.25-inch-bay-v1.0.zip
-
-Case STLs: https://github.com/bzeiss/retro-pcbs/tree/main/mccake-5.25-inch-bay/3dmodel
-
-There is no knob for the rotary encoder in the STL directory. I have just grabbed one from thingiverse for it.
-
-### Prerequisites
-
 You need a soldering iron, some solder and a 3D printer to build this. It is very generally easy to build.
 The PCB for the front panel can be ordered, for example, from jlcpcb.com, pcbway, oshpark or similar servies.
 
-### BOM
+### Images
+
+<p float="left">
+  <img src="https://user-images.githubusercontent.com/884834/124360159-944fea80-dc28-11eb-87fa-5ab4bda11be3.png" width="750">
+  <img src="https://user-images.githubusercontent.com/884834/124390280-16084c80-dceb-11eb-9aac-38e4baddc9fc.png" width="750">
+  <img src="https://user-images.githubusercontent.com/884834/124390288-26b8c280-dceb-11eb-93ac-455ed4f14fee.png" width="750">
+  <img src="https://user-images.githubusercontent.com/884834/132877155-81e0a804-c985-4adc-b823-88f555d96014.jpg" width="750">
+</p>
+
+### Schematic, Layout and Gerbers
+
+* Schematic (TODO)
+* PCB Layout (TODO)
+* [Gerber](https://github.com/bzeiss/retro-pcbs/blob/main/mccake-5.25-inch-bay/kicad/gerber/mccake-5.25-inch-bay-v1.0.zip)
+
+### Case
+
+* [Case STLs](https://github.com/bzeiss/retro-pcbs/tree/main/mccake-5.25-inch-bay/3dmodel)
+
+There is no knob for the rotary encoder in the STL directory. I have just grabbed one from thingiverse for it.
+
+### Bill of Materials
 
 Parts are mostly standard parts and can based obtained easily from AliExpress or any other electronics dealer.
 
@@ -34,7 +39,9 @@ Parts are mostly standard parts and can based obtained easily from AliExpress or
 |     1    | IDC cable with at least 9 pins in a row | [Amazon](https://www.amazon.de/dp/B07KFX57HV/ref=cm_sw_em_r_mt_dp_9ASK1YN18FPK2M1SWVQK?_encoding=UTF8&psc=1) | |
 |     1    | Serdaco WP32 McCake | | |
 
-### Configuration
+### Build instructions
+
+### Software Configuration
 
 These are the changes I have made to my mt32-pi.cfg
 
@@ -73,3 +80,7 @@ over_voltage_min=-16
 ```
 
 The pi4 section should be the default one starting mt32-pi 0.10.0 or so. Make sure you have the arm frequency adjustments in there in order to avoid high temperatures and throttling of the compute module 4.
+
+### Where can I get this?
+
+The project is open-source and DIY. It is easy to build even for beginners. I do not build this for others.
