@@ -1,3 +1,5 @@
+_Please read the [disclaimer](https://github.com/bzeiss/retro-pcbs/wiki) before consdering to use this._
+
 This is a 5.25" bay for retro PCs that use the [https://www.serdashop.com/](Serdaco/Serdashop) WP32 McCake [https://github.com/dwhinham/mt32-pi](mt32-pi) waveblaster extension. Be aware that Serdaco offers their own bay. This bay is a DIY alternative with a larger display and a rotary knob for volume control.
 
 Bay + PCB have been tested and seem to work well.
